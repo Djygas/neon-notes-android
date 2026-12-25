@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+
+# Release artifacts
+*.apk
+*.aab
+keystore.properties
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db
